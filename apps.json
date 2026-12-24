@@ -1,0 +1,54 @@
+{
+  "apps": [
+    {
+      "id": "nexio",
+      "name": "Nexio",
+      "description": "お小遣いの管理アプリ",
+      "repo": "mharuto0525/kura",
+      "tag": "nexio",
+      "icon": "N",
+      "color": "purple",
+      "visible": true
+    },
+    {
+      "id": "pasha-app",
+      "name": "Pasha",
+      "description": "友達と撮って共有する写真アプリ",
+      "repo": "mharuto0525/kura",
+      "tag": "pasha-app",
+      "icon": "P",
+      "color": "pink",
+      "visible": true
+    },
+    {
+      "id": "fukusou",
+      "name": "Fukusou",
+      "description": "気温と天気から今日の服装を提案",
+      "repo": "mharuto0525/kura",
+      "tag": "fukusou",
+      "icon": "服",
+      "color": "blue",
+      "visible": true
+    },
+    {
+      "id": "gomi-sute",
+      "name": "Gomi-sute",
+      "description": "ごみ収集カレンダーと分別辞典",
+      "repo": "mharuto0525/kura",
+      "tag": "gomi-sute",
+      "icon": "ご",
+      "color": "teal",
+      "visible": true
+    },
+    {
+      "id": "kadalog",
+      "name": "Kadalog",
+      "description": "課題の管理アプリ",
+      "repo": "mharuto0525/kura",
+      "tag": "kadalog",
+      "icon": "課",
+      "color": "amber",
+      "visible": true
+    }
+  ]
+}
